@@ -12,8 +12,9 @@ nav:
   - 2. Lenguaje de programación: lenguajes.md
   - 3. Programación orientada a objetos: POO.md
   - 4. Sindicación (LMSGI):
-      - S12 · RSS y Atom: s12.md
-      - Tutorial servicio RSS: tutorial-rss.md
+    - S12 · RSS y Atom: s12.md
+    - Tutorial servicio RSS: tutorial-rss.md
+    - Ejemplo: ejemplo.md
 
 theme:
   name: material

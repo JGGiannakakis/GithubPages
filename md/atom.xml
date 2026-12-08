@@ -3,7 +3,7 @@
   <id>https://jggiannakakis.github.io/GithubPages/atom.xml</id>
   <title>Apuntes Jorge Grau Giannakakis</title>
   <subtitle>Novedades de los apuntes y prácticas</subtitle>
-  <updated>2026-12-08T12:00:00+01:00</updated>
+  <updated>2026-12-08T12:04:00+01:00</updated>
   <author><name>Jorge Grau Giannakakis</name></author>
   <link href="https://jggiannakakis.github.io/GithubPages/" rel="alternate" type="text/html"/>
   <link href="https://jggiannakakis.github.io/GithubPages/atom.xml" rel="self" type="application/atom+xml"/>
@@ -25,5 +25,13 @@
     <link href="https://jggiannakakis.github.io/GithubPages/s12/" rel="alternate" type="text/html"/>
     <category term="LMSGI"/>
     <summary>Qué es la sindicación, estructura de un canal RSS 2.0 y Atom 1.0, formatos de fecha, validación, autodescubrimiento, agregadores y práctica P12 de TecnoSur.</summary>
+  </entry>
+  <entry>
+    <id>https://jggiannakakis.github.io/GithubPages/ejemplo/</id>
+    <title>Ejemplo</title>
+    <updated>2026-12-08T10:00:00+01:00</updated>
+    <link href="https://jggiannakakis.github.io/GithubPages/ejemplo/" rel="alternate" type="text/html"/>
+    <category term="LMSGI"/>
+    <summary>Un ejemplo</summary>
   </entry>
 </feed>

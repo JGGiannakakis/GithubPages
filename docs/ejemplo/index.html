@@ -1,0 +1,1418 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Documentación de prácticas y apuntes">
+      
+      
+        <meta name="author" content="Jorge Grau">
+      
+      
+        <link rel="canonical" href="https://jggiannakakis.github.io/GithubPages/ejemplo/">
+      
+      
+        <link rel="prev" href="../tutorial-rss/">
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+    
+    
+      
+        <title>Ejemplo - Apuntes Jorge Grau Giannakakis</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.484c7ddc.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  <link rel="alternate" type="application/rss+xml"
+        title="Apuntes Jorge Grau Giannakakis (RSS)"
+        href="https://jggiannakakis.github.io/GithubPages/rss.xml">
+  <link rel="alternate" type="application/atom+xml"
+        title="Apuntes Jorge Grau Giannakakis (Atom)"
+        href="https://jggiannakakis.github.io/GithubPages/atom.xml">
+
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="orange" data-md-color-accent="amber">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#s12-sindicacion-de-contenidos-rss-y-atom" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="Apuntes Jorge Grau Giannakakis" class="md-header__button md-logo" aria-label="Apuntes Jorge Grau Giannakakis" data-md-component="logo">
+      
+  <img src="../assets/images/logo.png" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Apuntes Jorge Grau Giannakakis
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Ejemplo
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="orange" data-md-color-accent="amber"  aria-label="Cambiar a oscuro"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Cambiar a oscuro" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="purple" data-md-color-accent="purple"  aria-label="Cambiar a claro"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Cambiar a claro" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href=".." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Inicio
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../algoritmos/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  1. Inroduccion a los algoritmos
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../lenguajes/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  2. Lenguaje de programación
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../POO/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  3. Programación orientada a objetos
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../s12/" class="md-tabs__link">
+          
+  
+  
+  4. Sindicación (LMSGI)
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+  
+
+<nav class="md-nav md-nav--primary md-nav--lifted md-nav--integrated" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="Apuntes Jorge Grau Giannakakis" class="md-nav__button md-logo" aria-label="Apuntes Jorge Grau Giannakakis" data-md-component="logo">
+      
+  <img src="../assets/images/logo.png" alt="logo">
+
+    </a>
+    Apuntes Jorge Grau Giannakakis
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Inicio
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../algoritmos/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. Inroduccion a los algoritmos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../lenguajes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Lenguaje de programación
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../POO/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. Programación orientada a objetos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4. Sindicación (LMSGI)
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    4. Sindicación (LMSGI)
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../s12/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    S12 · RSS y Atom
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../tutorial-rss/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tutorial servicio RSS
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ejemplo
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ejemplo
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#esto-es-un-ejemplo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Esto es un ejemplo!
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#1-que-es-la-sindicacion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. ¿Qué es la sindicación?
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. ¿Qué es la sindicación?">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#ventajas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ventajas
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ambitos-de-aplicacion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ámbitos de aplicación
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#las-dos-tecnologias-rss-y-atom" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Las dos tecnologías: RSS y Atom
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-estructura-de-un-canal" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Estructura de un canal
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. Estructura de un canal">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#canal-rss-20" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Canal RSS 2.0
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#elementos-de-rss-20" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Elementos de RSS 2.0
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#canal-atom-10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Canal Atom 1.0
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#fechas-el-error-mas-frecuente" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Fechas: el error más frecuente
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-validar-publicar-y-suscribirse" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Validar, publicar y suscribirse
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3. Validar, publicar y suscribirse">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#validar-el-canal" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Validar el canal
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#publicar-el-canal-en-el-servidor-web" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Publicar el canal en el servidor web
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#agregadores-y-directorios" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Agregadores y directorios
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#errores-tipicos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Errores típicos
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-resumen-la-plantilla-minima" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Resumen: la plantilla mínima
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-practica-p12-el-canal-de-novedades-de-tecnosur" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Práctica P12 · El canal de novedades de TecnoSur
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset"><a class="md-content__button md-icon" download href="ejemplo.pdf" title="PDF"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 10.5h1v3h-1v-3m-5 1h1v-1H7v1M20 6v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2M9.5 10.5A1.5 1.5 0 0 0 8 9H5.5v6H7v-2h1a1.5 1.5 0 0 0 1.5-1.5v-1m5 0A1.5 1.5 0 0 0 13 9h-2.5v6H13a1.5 1.5 0 0 0 1.5-1.5v-3m4-1.5h-3v6H17v-2h1.5v-1.5H17v-1h1.5V9z"></path></svg></a>
+                
+                  
+
+
+
+<h1 id="s12-sindicacion-de-contenidos-rss-y-atom">S12 · Sindicación de contenidos: RSS y Atom</h1>
+<div class="admonition info">
+<p class="admonition-title">Sesión 12 · UD4 Sindicación</p>
+<p>Lenguajes de marcas y sistemas de gestión de información (LMSGI) · 1.º · RA3, CE a) – g)</p>
+</div>
+<div class="admonition abstract">
+<p class="admonition-title">En esta sesión</p>
+<p>Repaso de XML (S11) · qué es la sindicación y para qué sirve · estructura de un canal RSS 2.0 y Atom 1.0 · formatos de fecha · validar, publicar y suscribirse · errores típicos · práctica P12.</p>
+</div>
+<hr />
+<h2 id="esto-es-un-ejemplo">Esto es un ejemplo!</h2>
+<div class="admonition note">
+<p class="admonition-title">RSS y Atom son XML</p>
+<p>Todo lo visto en la S11 (bien formado, entidades, CDATA, espacios de nombres) se aplica aquí.</p>
+</div>
+<table>
+<thead>
+<tr>
+<th>Necesito…</th>
+<th>Código</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Declarar el documento</td>
+<td><code>&lt;?xml version="1.0" encoding="UTF-8"?&gt;</code></td>
+</tr>
+<tr>
+<td>Un elemento vacío llamado <code>oferta</code></td>
+<td><code>&lt;oferta/&gt;</code></td>
+</tr>
+<tr>
+<td>Escribir <code>&amp;</code> dentro del texto</td>
+<td><code>&amp;amp;</code></td>
+</tr>
+<tr>
+<td>Texto con <code>&lt;</code> y <code>&amp;</code> sin escaparlos</td>
+<td><code>&lt;![CDATA[ … ]]&gt;</code></td>
+</tr>
+<tr>
+<td>Declarar el prefijo <code>prov</code> para un vocabulario</td>
+<td><code>xmlns:prov="https://…"</code></td>
+</tr>
+<tr>
+<td>Comprobar en la terminal que está bien formado</td>
+<td><code>xmllint --noout fichero.xml</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="1-que-es-la-sindicacion">1. ¿Qué es la sindicación?</h2>
+<p>La sindicación permite <strong>recibir en un solo sitio las novedades de muchas webs</strong>.</p>
+<div class="highlight"><pre><span></span><code> Web de TecnoSur ──┐
+ Blog de un medio ─┼──▶ canal (fichero XML) ──▶ AGREGADOR ──▶ la persona lee
+ Avisos de INCIBE ─┘    con las novedades       (lector RSS)    todo junto
+</code></pre></div>
+<ul>
+<li>Cada web publica un <strong>canal</strong> (<em>feed</em>): un fichero XML con sus últimas publicaciones.</li>
+<li>Un <strong>agregador</strong> revisa esos canales periódicamente y enseña lo que haya de nuevo.</li>
+<li>La persona se <strong>suscribe</strong> al canal y ya no necesita entrar en cada web.</li>
+</ul>
+<h3 id="ventajas">Ventajas</h3>
+<ul>
+<li><strong>Usuario:</strong> lo tiene todo reunido, sin algoritmos ni anuncios, y no tiene que dar su correo.</li>
+<li><strong>Quien publica:</strong> llega a sus lectores sin depender de las redes sociales, con un formato estándar.</li>
+<li><strong>Máquinas:</strong> el XML se procesa con facilidad, así que otros programas pueden reutilizar el contenido.</li>
+</ul>
+<h3 id="ambitos-de-aplicacion">Ámbitos de aplicación</h3>
+<table>
+<thead>
+<tr>
+<th>Ámbito</th>
+<th>Ejemplos</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Noticias y blogs</td>
+<td>Periódicos, blogs técnicos; en WordPress cualquier blog ofrece su canal en <code>/feed</code></td>
+</tr>
+<tr>
+<td>Pódcast</td>
+<td>Se distribuyen todos mediante un canal RSS que enlaza los audios</td>
+</tr>
+<tr>
+<td>Administración pública</td>
+<td>Boletines oficiales (BOE, DOGV), avisos, convocatorias</td>
+</tr>
+<tr>
+<td>Seguridad informática</td>
+<td>Avisos de INCIBE-CERT, vulnerabilidades (CVE), boletines de fabricantes</td>
+</tr>
+<tr>
+<td>Software</td>
+<td>Nuevas versiones (las <em>releases</em> de GitHub se ofrecen en Atom), estado de servicios</td>
+</tr>
+<tr>
+<td>Comercio</td>
+<td>Novedades y ofertas de una tienda, como TecnoSur</td>
+</tr>
+</tbody>
+</table>
+<div class="admonition tip">
+<p class="admonition-title">Buena práctica de administración de sistemas</p>
+<p>Suscribirse a los avisos de seguridad y a las nuevas versiones del software que se mantiene.</p>
+</div>
+<h3 id="las-dos-tecnologias-rss-y-atom">Las dos tecnologías: RSS y Atom</h3>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>RSS 2.0</th>
+<th>Atom 1.0</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Nombre</td>
+<td><em>Really Simple Syndication</em></td>
+<td><em>Atom Syndication Format</em></td>
+</tr>
+<tr>
+<td>Estándar</td>
+<td>Especificación de la comunidad (2003)</td>
+<td>RFC 4287 del IETF (2005)</td>
+</tr>
+<tr>
+<td>Raíz</td>
+<td><code>&lt;rss version="2.0"&gt;</code> → <code>&lt;channel&gt;</code></td>
+<td><code>&lt;feed xmlns="http://www.w3.org/2005/Atom"&gt;</code></td>
+</tr>
+<tr>
+<td>Cada noticia</td>
+<td><code>&lt;item&gt;</code></td>
+<td><code>&lt;entry&gt;</code></td>
+</tr>
+<tr>
+<td>Fecha</td>
+<td>RFC 822: <code>Wed, 21 Oct 2026 10:00:00 +0200</code></td>
+<td>RFC 3339: <code>2026-10-21T10:00:00+02:00</code></td>
+</tr>
+<tr>
+<td>Contenido</td>
+<td><code>description</code> (texto o HTML escapado)</td>
+<td><code>summary</code> y <code>content</code> con tipo declarado</td>
+</tr>
+<tr>
+<td>Uso</td>
+<td>El más extendido (pódcast, blogs)</td>
+<td>Más riguroso (GitHub, Blogger)</td>
+</tr>
+</tbody>
+</table>
+<h2 id="2-estructura-de-un-canal">2. Estructura de un canal</h2>
+<h3 id="canal-rss-20">Canal RSS 2.0</h3>
+<div class="highlight"><pre><span></span><code><span class="cp">&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;</span>
+<span class="nt">&lt;rss</span><span class="w"> </span><span class="na">version=</span><span class="s">&quot;2.0&quot;</span><span class="w"> </span><span class="na">xmlns:atom=</span><span class="s">&quot;http://www.w3.org/2005/Atom&quot;</span><span class="nt">&gt;</span>
+<span class="w">  </span><span class="nt">&lt;channel&gt;</span>
+<span class="w">    </span><span class="nt">&lt;title&gt;</span>TecnoSur<span class="w"> </span>Components<span class="w"> </span>·<span class="w"> </span>Novedades<span class="nt">&lt;/title&gt;</span>
+<span class="w">    </span><span class="nt">&lt;link&gt;</span>https://tecnosur.example/<span class="nt">&lt;/link&gt;</span>
+<span class="w">    </span><span class="nt">&lt;description&gt;</span>Nuevos<span class="w"> </span>productos<span class="w"> </span>y<span class="w"> </span>ofertas<span class="w"> </span>de<span class="w"> </span>TecnoSur<span class="w"> </span>Components<span class="nt">&lt;/description&gt;</span>
+<span class="w">    </span><span class="nt">&lt;language&gt;</span>es-es<span class="nt">&lt;/language&gt;</span>
+<span class="w">    </span><span class="nt">&lt;lastBuildDate&gt;</span>Wed,<span class="w"> </span>21<span class="w"> </span>Oct<span class="w"> </span>2026<span class="w"> </span>10:00:00<span class="w"> </span>+0200<span class="nt">&lt;/lastBuildDate&gt;</span>
+<span class="w">    </span><span class="nt">&lt;atom:link</span><span class="w"> </span><span class="na">href=</span><span class="s">&quot;https://tecnosur.example/rss.xml&quot;</span><span class="w"> </span><span class="na">rel=</span><span class="s">&quot;self&quot;</span><span class="w"> </span><span class="na">type=</span><span class="s">&quot;application/rss+xml&quot;</span><span class="nt">/&gt;</span>
+
+<span class="w">    </span><span class="nt">&lt;item&gt;</span>
+<span class="w">      </span><span class="nt">&lt;title&gt;</span>Nuevo<span class="w"> </span>portátil<span class="w"> </span>TecnoBook<span class="w"> </span>Pro<span class="nt">&lt;/title&gt;</span>
+<span class="w">      </span><span class="nt">&lt;link&gt;</span>https://tecnosur.example/productos.html#portatiles<span class="nt">&lt;/link&gt;</span>
+<span class="w">      </span><span class="nt">&lt;description&gt;</span>16<span class="w"> </span>pulgadas,<span class="w"> </span>32<span class="w"> </span>GB<span class="w"> </span>de<span class="w"> </span>RAM<span class="w"> </span>y<span class="w"> </span>SSD<span class="w"> </span>de<span class="w"> </span>1<span class="w"> </span>TB<span class="w"> </span>por<span class="w"> </span>1.299<span class="w"> </span>€.<span class="nt">&lt;/description&gt;</span>
+<span class="w">      </span><span class="nt">&lt;pubDate&gt;</span>Wed,<span class="w"> </span>21<span class="w"> </span>Oct<span class="w"> </span>2026<span class="w"> </span>09:30:00<span class="w"> </span>+0200<span class="nt">&lt;/pubDate&gt;</span>
+<span class="w">      </span><span class="nt">&lt;guid&gt;</span>https://tecnosur.example/novedades/tecnobook-pro<span class="nt">&lt;/guid&gt;</span>
+<span class="w">    </span><span class="nt">&lt;/item&gt;</span>
+<span class="w">    </span><span class="cm">&lt;!-- … más &lt;item&gt; … --&gt;</span>
+<span class="w">  </span><span class="nt">&lt;/channel&gt;</span>
+<span class="nt">&lt;/rss&gt;</span>
+</code></pre></div>
+<p>Fíjate en que <code>atom:link</code> usa el prefijo <code>atom</code>, así que hay que <strong>declarar su espacio de nombres</strong> en <code>&lt;rss&gt;</code>, tal como se vio en la S11.</p>
+<h3 id="elementos-de-rss-20">Elementos de RSS 2.0</h3>
+<table>
+<thead>
+<tr>
+<th>Elemento</th>
+<th>Dónde</th>
+<th>¿Obligatorio?</th>
+<th>Contiene</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>title</code></td>
+<td><code>channel</code> e <code>item</code></td>
+<td>Sí (en <code>item</code>, basta <code>title</code> o <code>description</code>)</td>
+<td>Título del canal o de la noticia</td>
+</tr>
+<tr>
+<td><code>link</code></td>
+<td><code>channel</code> e <code>item</code></td>
+<td>Sí en <code>channel</code></td>
+<td>URL <strong>absoluta</strong> de la web o de la noticia</td>
+</tr>
+<tr>
+<td><code>description</code></td>
+<td><code>channel</code> e <code>item</code></td>
+<td>Sí en <code>channel</code></td>
+<td>Resumen</td>
+</tr>
+<tr>
+<td><code>language</code></td>
+<td><code>channel</code></td>
+<td>No</td>
+<td>Idioma, p. ej. <code>es-es</code></td>
+</tr>
+<tr>
+<td><code>pubDate</code></td>
+<td><code>item</code></td>
+<td>No</td>
+<td>Fecha de publicación (RFC 822)</td>
+</tr>
+<tr>
+<td><code>guid</code></td>
+<td><code>item</code></td>
+<td>Recomendado</td>
+<td>Identificador único de la noticia</td>
+</tr>
+<tr>
+<td><code>enclosure</code></td>
+<td><code>item</code></td>
+<td>No</td>
+<td>Fichero adjunto (el audio de un pódcast)</td>
+</tr>
+<tr>
+<td><code>atom:link rel="self"</code></td>
+<td><code>channel</code></td>
+<td>Recomendado</td>
+<td>URL del propio canal</td>
+</tr>
+</tbody>
+</table>
+<div class="admonition warning">
+<p class="admonition-title">URL siempre absolutas (<code>https://…</code>)</p>
+<p>El agregador no sabe desde qué dirección se leyó el fichero, así que no puede resolver una ruta relativa como <code>productos.html</code>.</p>
+</div>
+<h3 id="canal-atom-10">Canal Atom 1.0</h3>
+<div class="highlight"><pre><span></span><code><span class="cp">&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;</span>
+<span class="nt">&lt;feed</span><span class="w"> </span><span class="na">xmlns=</span><span class="s">&quot;http://www.w3.org/2005/Atom&quot;</span><span class="w"> </span><span class="na">xml:lang=</span><span class="s">&quot;es&quot;</span><span class="nt">&gt;</span>
+<span class="w">  </span><span class="nt">&lt;id&gt;</span>https://tecnosur.example/atom.xml<span class="nt">&lt;/id&gt;</span>
+<span class="w">  </span><span class="nt">&lt;title&gt;</span>TecnoSur<span class="w"> </span>Components<span class="w"> </span>·<span class="w"> </span>Novedades<span class="nt">&lt;/title&gt;</span>
+<span class="w">  </span><span class="nt">&lt;updated&gt;</span>2026-10-21T10:00:00+02:00<span class="nt">&lt;/updated&gt;</span>
+<span class="w">  </span><span class="nt">&lt;author&gt;&lt;name&gt;</span>TecnoSur<span class="w"> </span>Components<span class="nt">&lt;/name&gt;&lt;/author&gt;</span>
+<span class="w">  </span><span class="nt">&lt;link</span><span class="w"> </span><span class="na">href=</span><span class="s">&quot;https://tecnosur.example/&quot;</span><span class="w"> </span><span class="na">rel=</span><span class="s">&quot;alternate&quot;</span><span class="nt">/&gt;</span>
+<span class="w">  </span><span class="nt">&lt;link</span><span class="w"> </span><span class="na">href=</span><span class="s">&quot;https://tecnosur.example/atom.xml&quot;</span><span class="w"> </span><span class="na">rel=</span><span class="s">&quot;self&quot;</span><span class="nt">/&gt;</span>
+
+<span class="w">  </span><span class="nt">&lt;entry&gt;</span>
+<span class="w">    </span><span class="nt">&lt;id&gt;</span>https://tecnosur.example/novedades/tecnobook-pro<span class="nt">&lt;/id&gt;</span>
+<span class="w">    </span><span class="nt">&lt;title&gt;</span>Nuevo<span class="w"> </span>portátil<span class="w"> </span>TecnoBook<span class="w"> </span>Pro<span class="nt">&lt;/title&gt;</span>
+<span class="w">    </span><span class="nt">&lt;updated&gt;</span>2026-10-21T09:30:00+02:00<span class="nt">&lt;/updated&gt;</span>
+<span class="w">    </span><span class="nt">&lt;link</span><span class="w"> </span><span class="na">href=</span><span class="s">&quot;https://tecnosur.example/productos.html#portatiles&quot;</span><span class="nt">/&gt;</span>
+<span class="w">    </span><span class="nt">&lt;summary&gt;</span>16<span class="w"> </span>pulgadas,<span class="w"> </span>32<span class="w"> </span>GB<span class="w"> </span>de<span class="w"> </span>RAM<span class="w"> </span>y<span class="w"> </span>SSD<span class="w"> </span>de<span class="w"> </span>1<span class="w"> </span>TB<span class="w"> </span>por<span class="w"> </span>1.299<span class="w"> </span>€.<span class="nt">&lt;/summary&gt;</span>
+<span class="w">  </span><span class="nt">&lt;/entry&gt;</span>
+<span class="nt">&lt;/feed&gt;</span>
+</code></pre></div>
+<p><strong>Obligatorios en Atom</strong>, tanto en <code>feed</code> como en cada <code>entry</code>: <code>id</code>, <code>title</code> y <code>updated</code>. Además debe haber <code>author</code>, en el canal o en cada entrada.</p>
+<h3 id="fechas-el-error-mas-frecuente">Fechas: el error más frecuente</h3>
+<table>
+<thead>
+<tr>
+<th>Formato</th>
+<th>Ejemplo</th>
+<th>Se usa en</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>RFC 822</td>
+<td><code>Wed, 21 Oct 2026 09:30:00 +0200</code></td>
+<td>RSS (<code>pubDate</code>, <code>lastBuildDate</code>)</td>
+</tr>
+<tr>
+<td>RFC 3339</td>
+<td><code>2026-10-21T09:30:00+02:00</code></td>
+<td>Atom (<code>updated</code>, <code>published</code>)</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>En RSS, el día de la semana y el mes se escriben <strong>en inglés y abreviados</strong>: <code>Mon</code>, <code>Tue</code>, <code>Wed</code>… · <code>Jan</code>, <code>Feb</code>, <code>Oct</code>…</li>
+<li>La <strong>zona horaria es obligatoria</strong>: <code>+0200</code> en horario de verano peninsular y <code>+0100</code> en invierno.</li>
+</ul>
+<p>Para sacar la fecha actual en la terminal:</p>
+<div class="highlight"><pre><span></span><code>date<span class="w"> </span>-R<span class="w">                    </span><span class="c1"># RFC 822 (RSS)</span>
+date<span class="w"> </span>--rfc-3339<span class="o">=</span>seconds<span class="w">    </span><span class="c1"># RFC 3339 (Atom): cambia el espacio por una T</span>
+</code></pre></div>
+<h2 id="3-validar-publicar-y-suscribirse">3. Validar, publicar y suscribirse</h2>
+<h3 id="validar-el-canal">Validar el canal</h3>
+<ol>
+<li><strong>¿Está bien formado?</strong> → <code>xmllint --noout rss.xml</code></li>
+<li><strong>¿Cumple RSS o Atom?</strong> → <a href="https://validator.w3.org/feed/">W3C Feed Validation Service</a></li>
+<li><em>Validate by URI</em>: si el canal ya está publicado en Internet.</li>
+<li><em>Validate by Direct Input</em>: pegando el código.</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>Mensaje del validador</th>
+<th>Causa</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>pubDate must be an RFC-822 date-time</code></td>
+<td>Fecha mal escrita o en español</td>
+</tr>
+<tr>
+<td><code>link must be a full and valid URL</code></td>
+<td>URL relativa (<code>productos.html</code>)</td>
+</tr>
+<tr>
+<td><code>Missing atom:link with rel="self"</code></td>
+<td>Recomendación: añadir <code>atom:link</code></td>
+</tr>
+<tr>
+<td><code>guid values must not be duplicated</code></td>
+<td>Dos noticias con el mismo <code>guid</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="publicar-el-canal-en-el-servidor-web">Publicar el canal en el servidor web</h3>
+<p>Los canales son ficheros más del sitio:</p>
+<div class="highlight"><pre><span></span><code>tecnosur/
+├── index.html
+├── rss.xml    ← canal RSS
+└── atom.xml   ← canal Atom
+</code></pre></div>
+<p><strong>Autodescubrimiento:</strong> se avisa al navegador y al agregador desde el <code>&lt;head&gt;</code> de la página:</p>
+<div class="highlight"><pre><span></span><code><span class="p">&lt;</span><span class="nt">head</span><span class="p">&gt;</span>
+  …
+  <span class="p">&lt;</span><span class="nt">link</span> <span class="na">rel</span><span class="o">=</span><span class="s">&quot;alternate&quot;</span> <span class="na">type</span><span class="o">=</span><span class="s">&quot;application/rss+xml&quot;</span>
+        <span class="na">title</span><span class="o">=</span><span class="s">&quot;Novedades de TecnoSur (RSS)&quot;</span> <span class="na">href</span><span class="o">=</span><span class="s">&quot;rss.xml&quot;</span><span class="p">&gt;</span>
+  <span class="p">&lt;</span><span class="nt">link</span> <span class="na">rel</span><span class="o">=</span><span class="s">&quot;alternate&quot;</span> <span class="na">type</span><span class="o">=</span><span class="s">&quot;application/atom+xml&quot;</span>
+        <span class="na">title</span><span class="o">=</span><span class="s">&quot;Novedades de TecnoSur (Atom)&quot;</span> <span class="na">href</span><span class="o">=</span><span class="s">&quot;atom.xml&quot;</span><span class="p">&gt;</span>
+<span class="p">&lt;/</span><span class="nt">head</span><span class="p">&gt;</span>
+</code></pre></div>
+<p>Así basta con dar al agregador la dirección de la web y él encuentra el canal. Apache y nginx ya sirven los <code>.xml</code> con un tipo XML correcto sin configurar nada (GitHub Pages también: este sitio lo demuestra).</p>
+<h3 id="agregadores-y-directorios">Agregadores y directorios</h3>
+<table>
+<thead>
+<tr>
+<th>Tipo</th>
+<th>Ejemplos</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Escritorio</td>
+<td>Thunderbird (cuenta de <em>Noticias y blogs</em>), NetNewsWire, QuiteRSS</td>
+</tr>
+<tr>
+<td>Web / móvil</td>
+<td>Feedly, Inoreader, NewsBlur</td>
+</tr>
+<tr>
+<td>Autoalojado</td>
+<td>FreshRSS, Tiny Tiny RSS: los instala el administrador en su propio servidor</td>
+</tr>
+<tr>
+<td>Directorios</td>
+<td>Buscadores y listas de canales por temas; hoy, sobre todo, directorios de pódcast</td>
+</tr>
+</tbody>
+</table>
+<p>FreshRSS en Docker (ampliación de la práctica):</p>
+<div class="highlight"><pre><span></span><code>docker<span class="w"> </span>run<span class="w"> </span>-d<span class="w"> </span>--name<span class="w"> </span>freshrss<span class="w"> </span>-p<span class="w"> </span><span class="m">8080</span>:80<span class="w"> </span>freshrss/freshrss
+<span class="c1"># → abrir http://localhost:8080 y seguir el asistente</span>
+</code></pre></div>
+<p>Las suscripciones se exportan e importan en <strong>OPML</strong>, que es otro formato XML.</p>
+<h3 id="errores-tipicos">Errores típicos</h3>
+<table>
+<thead>
+<tr>
+<th>Síntoma</th>
+<th>Causa habitual</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>El agregador dice que no es un canal válido</td>
+<td>El XML no está bien formado (<code>&amp;</code> sin escapar…)</td>
+</tr>
+<tr>
+<td>Noticias sin fecha o con fecha rara</td>
+<td><code>pubDate</code> no está en RFC 822</td>
+</tr>
+<tr>
+<td>Los enlaces de las noticias no funcionan</td>
+<td>URL relativas en lugar de absolutas</td>
+</tr>
+<tr>
+<td>Al actualizar, salen noticias repetidas</td>
+<td>Se ha cambiado el <code>guid</code> / <code>id</code> de noticias antiguas</td>
+</tr>
+<tr>
+<td>El agregador no encuentra el canal desde la web</td>
+<td>Falta <code>&lt;link rel="alternate"&gt;</code> en el <code>&lt;head&gt;</code></td>
+</tr>
+<tr>
+<td>Las tildes salen mal</td>
+<td>El fichero no está guardado en UTF-8</td>
+</tr>
+</tbody>
+</table>
+<h2 id="4-resumen-la-plantilla-minima">4. Resumen: la plantilla mínima</h2>
+<div class="highlight"><pre><span></span><code><span class="cp">&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;</span>
+<span class="nt">&lt;rss</span><span class="w"> </span><span class="na">version=</span><span class="s">&quot;2.0&quot;</span><span class="w"> </span><span class="na">xmlns:atom=</span><span class="s">&quot;http://www.w3.org/2005/Atom&quot;</span><span class="nt">&gt;</span>
+<span class="w">  </span><span class="nt">&lt;channel&gt;</span>
+<span class="w">    </span><span class="nt">&lt;title&gt;</span>…<span class="nt">&lt;/title&gt;</span><span class="w"> </span><span class="nt">&lt;link&gt;</span>https://…<span class="nt">&lt;/link&gt;</span><span class="w"> </span><span class="nt">&lt;description&gt;</span>…<span class="nt">&lt;/description&gt;</span>
+<span class="w">    </span><span class="nt">&lt;language&gt;</span>es-es<span class="nt">&lt;/language&gt;</span>
+<span class="w">    </span><span class="nt">&lt;atom:link</span><span class="w"> </span><span class="na">href=</span><span class="s">&quot;https://…/rss.xml&quot;</span><span class="w"> </span><span class="na">rel=</span><span class="s">&quot;self&quot;</span><span class="w"> </span><span class="na">type=</span><span class="s">&quot;application/rss+xml&quot;</span><span class="nt">/&gt;</span>
+<span class="w">    </span><span class="nt">&lt;item&gt;</span>
+<span class="w">      </span><span class="nt">&lt;title&gt;</span>…<span class="nt">&lt;/title&gt;</span><span class="w"> </span><span class="nt">&lt;link&gt;</span>https://…<span class="nt">&lt;/link&gt;</span><span class="w"> </span><span class="nt">&lt;description&gt;</span>…<span class="nt">&lt;/description&gt;</span>
+<span class="w">      </span><span class="nt">&lt;pubDate&gt;</span>Wed,<span class="w"> </span>21<span class="w"> </span>Oct<span class="w"> </span>2026<span class="w"> </span>09:30:00<span class="w"> </span>+0200<span class="nt">&lt;/pubDate&gt;</span>
+<span class="w">      </span><span class="nt">&lt;guid&gt;</span>https://…/identificador-unico<span class="nt">&lt;/guid&gt;</span>
+<span class="w">    </span><span class="nt">&lt;/item&gt;</span>
+<span class="w">  </span><span class="nt">&lt;/channel&gt;</span>
+<span class="nt">&lt;/rss&gt;</span>
+</code></pre></div>
+<div class="highlight"><pre><span></span><code><span class="p">&lt;</span><span class="nt">link</span> <span class="na">rel</span><span class="o">=</span><span class="s">&quot;alternate&quot;</span> <span class="na">type</span><span class="o">=</span><span class="s">&quot;application/rss+xml&quot;</span> <span class="na">title</span><span class="o">=</span><span class="s">&quot;Novedades&quot;</span> <span class="na">href</span><span class="o">=</span><span class="s">&quot;rss.xml&quot;</span><span class="p">&gt;</span>
+</code></pre></div>
+<p>Validar: <code>xmllint --noout rss.xml</code> → <a href="https://validator.w3.org/feed/">validator.w3.org/feed</a></p>
+<h2 id="5-practica-p12-el-canal-de-novedades-de-tecnosur">5. Práctica P12 · El canal de novedades de TecnoSur</h2>
+<p>Evalúa el RA3, CE a) – g). Se parte de la solución de la P10 (propia o la del profesor) y se usa <code>https://tecnosur.example/</code> como dirección del sitio.</p>
+<div class="highlight"><pre><span></span><code>p12-apellido-nombre/
+├── rss.xml      ← NUEVO: canal RSS 2.0 con las novedades de la tienda
+├── atom.xml     ← NUEVO: el mismo contenido en Atom 1.0
+├── index.html   ← autodescubrimiento
+├── …
+└── img/ docs/ video/ audio/
+</code></pre></div>
+<p>Pista: para el agregador, abre el sitio con Live Server y usa <code>http://127.0.0.1:5500/rss.xml</code>.</p>
+<p><strong>Nivel básico (hasta 5)</strong>
+- <code>rss.xml</code> bien formado con <code>channel</code>, <code>title</code>, <code>link</code>, <code>description</code> y <code>language</code>.
+- Al menos 5 <code>item</code> con <code>title</code>, <code>link</code> y <code>description</code>.
+- URL absolutas en todos los <code>link</code>.
+- Canal válido en el W3C Feed Validation Service.</p>
+<p><strong>Nivel estándar (hasta 8)</strong>
+- <code>pubDate</code> en RFC 822 y <code>guid</code> único en cada <code>item</code>.
+- <code>atom:link rel="self"</code> con su espacio de nombres.
+- Autodescubrimiento con <code>&lt;link rel="alternate"&gt;</code> en el <code>&lt;head&gt;</code> de <code>index.html</code>.
+- Suscripción en Thunderbird u otro agregador (captura).</p>
+<p><strong>Ampliación (hasta 10)</strong>
+- <code>atom.xml</code> con el mismo contenido, válido y también autodescubrible.
+- FreshRSS en Docker con los canales de TecnoSur e INCIBE-CERT, y exportación OPML.
+- Un <code>item</code> de pódcast con <code>enclosure</code> que apunte a <code>audio/sintonia.mp3</code>.</p>
+<p><strong>Entrega:</strong> carpeta comprimida <code>p12-apellido-nombre.zip</code> en Aules, con capturas del validador y del agregador con el canal suscrito.</p>
+<hr />
+<div class="admonition example">
+<p class="admonition-title">Este sitio lo aplica</p>
+<p>Estos apuntes tienen su propio canal <a href="https://jggiannakakis.github.io/GithubPages/rss.xml">RSS</a> y <a href="https://jggiannakakis.github.io/GithubPages/atom.xml">Atom</a> con autodescubrimiento. Cómo se ha montado: <a href="../tutorial-rss/">Tutorial: servicio RSS con GitHub Pages</a>.</p>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+        
+<div class="md-social">
+  
+    
+    
+    
+    
+      
+      
+    
+    <a href="https://github.com/" target="_blank" rel="noopener" title="github.com" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+    </a>
+  
+    
+    
+    
+    
+    <a href="https://jggiannakakis.github.io/GithubPages/rss.xml" target="_blank" rel="noopener" title="Canal RSS" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M6.18 15.64a2.18 2.18 0 0 1 2.18 2.18C8.36 19 7.38 20 6.18 20 5 20 4 19 4 17.82a2.18 2.18 0 0 1 2.18-2.18M4 4.44A15.56 15.56 0 0 1 19.56 20h-2.83A12.73 12.73 0 0 0 4 7.27zm0 5.66a9.9 9.9 0 0 1 9.9 9.9h-2.83A7.07 7.07 0 0 0 4 12.93z"/></svg>
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.tabs", "navigation.sections", "navigation.top", "toc.integrate", "search.highlight", "content.code.copy"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.79ae519e.min.js"></script>
+      
+        <script src="https://unpkg.com/medium-zoom/dist/medium-zoom.min.js"></script>
+      
+    
+  </body>
+</html>
