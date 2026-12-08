@@ -1,6 +1,7 @@
 site_name: Apuntes Jorge Grau Giannakakis
 site_description: Documentación de prácticas y apuntes
 site_author: Jorge Grau
+site_url: https://jggiannakakis.github.io/GithubPages/
 
 docs_dir: md
 site_dir: docs
@@ -10,9 +11,13 @@ nav:
   - 1. Inroduccion a los algoritmos: algoritmos.md
   - 2. Lenguaje de programación: lenguajes.md
   - 3. Programación orientada a objetos: POO.md
+  - 4. Sindicación (LMSGI):
+      - S12 · RSS y Atom: s12.md
+      - Tutorial servicio RSS: tutorial-rss.md
 
 theme:
   name: material
+  custom_dir: overrides
   logo: assets/images/logo.png
   favicon: assets/images/favicon.png
 
@@ -65,6 +70,9 @@ extra:
   social:
     - icon: fontawesome/brands/github
       link: https://github.com/
+    - icon: material/rss
+      link: https://jggiannakakis.github.io/GithubPages/rss.xml
+      name: Canal RSS
 
 extra_javascript:
   - https://unpkg.com/medium-zoom/dist/medium-zoom.min.js

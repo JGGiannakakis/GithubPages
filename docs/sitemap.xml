@@ -1,3 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+    <url>
+         <loc>https://jggiannakakis.github.io/GithubPages/</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://jggiannakakis.github.io/GithubPages/POO/</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://jggiannakakis.github.io/GithubPages/algoritmos/</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://jggiannakakis.github.io/GithubPages/lenguajes/</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://jggiannakakis.github.io/GithubPages/s12/</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
+         <loc>https://jggiannakakis.github.io/GithubPages/tutorial-rss/</loc>
+         <lastmod>2026-12-08</lastmod>
+    </url>
 </urlset>

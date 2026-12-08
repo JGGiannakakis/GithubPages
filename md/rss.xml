@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Apuntes Jorge Grau Giannakakis</title>
+    <link>https://jggiannakakis.github.io/GithubPages/</link>
+    <description>Novedades de los apuntes y prácticas</description>
+    <language>es-es</language>
+    <lastBuildDate>Tue, 08 Dec 2026 12:00:00 +0100</lastBuildDate>
+    <atom:link href="https://jggiannakakis.github.io/GithubPages/rss.xml" rel="self" type="application/rss+xml"/>
+
+    <!-- Las novedades más recientes van primero -->
+    <item>
+      <title>Tutorial: servicio RSS con GitHub Pages</title>
+      <link>https://jggiannakakis.github.io/GithubPages/tutorial-rss/</link>
+      <description>Paso a paso para añadir un canal RSS 2.0 y Atom 1.0 escritos a mano a un sitio MkDocs publicado en GitHub Pages: site_url, autodescubrimiento, validación y publicación de novedades.</description>
+      <pubDate>Tue, 08 Dec 2026 12:00:00 +0100</pubDate>
+      <guid>https://jggiannakakis.github.io/GithubPages/tutorial-rss/</guid>
+      <category>Tutorial</category>
+    </item>
+
+    <item>
+      <title>S12 · Sindicación de contenidos: RSS y Atom</title>
+      <link>https://jggiannakakis.github.io/GithubPages/s12/</link>
+      <description>Qué es la sindicación, estructura de un canal RSS 2.0 y Atom 1.0, formatos de fecha, validación, autodescubrimiento, agregadores y práctica P12 de TecnoSur.</description>
+      <pubDate>Tue, 08 Dec 2026 10:00:00 +0100</pubDate>
+      <guid>https://jggiannakakis.github.io/GithubPages/s12/</guid>
+      <category>LMSGI</category>
+    </item>
+  </channel>
+</rss>

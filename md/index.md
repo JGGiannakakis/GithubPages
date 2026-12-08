@@ -12,6 +12,12 @@ Bienvenido a los apuntes de **Programación Introductoria**.
 - Diseño de algoritmos
 - Lenguajes de programación
 - Programación orientada a objetos (Java)
+- [Sindicación de contenidos: RSS y Atom (S12)](s12.md)
+
+---
+
+!!! tip "Suscríbete a las novedades"
+    Añade estos apuntes a tu agregador (Thunderbird, Feedly, Inoreader…) con el canal [RSS](rss.xml) o [Atom](atom.xml), o dándole simplemente la dirección de esta web.
 
 ---
 

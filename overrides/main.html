@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+
+{# Autodescubrimiento de los canales RSS y Atom en todas las páginas #}
+{% block extrahead %}
+  <link rel="alternate" type="application/rss+xml"
+        title="{{ config.site_name }} (RSS)"
+        href="{{ config.site_url }}rss.xml">
+  <link rel="alternate" type="application/atom+xml"
+        title="{{ config.site_name }} (Atom)"
+        href="{{ config.site_url }}atom.xml">
+{% endblock %}
